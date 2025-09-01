@@ -6,6 +6,11 @@ export default class Greeting extends Component{
         name: this.props.name
     }
 
+    constructor(props){
+        super(props)
+        this.setType = this.setType.bind(this);
+    }
+
     setType(e){
         this.setState({ type: e.target.value});
     }
@@ -21,7 +26,7 @@ export default class Greeting extends Component{
             <div>
                 <h1>{type}, {name}!</h1>
                 <hr />
-                <input type="text" value={type} onChange={e => this.setType(e)} />
+                <input type="text" value={type} onChange={this.setType} />
                 <input type="text" value={name} onChange={e => this.setName(e)} />
             </div>
         )
