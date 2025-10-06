@@ -1,9 +1,9 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 
-import Greeting from "./components/Greeting";
+import Parent from "./components/Parent";
 
-const element = <Greeting type="Hello" name="Ivan" />;
+const element = <Parent name="Ivan" lastName="Silva" />;
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(element);
 
